@@ -7,3 +7,5 @@ Use this simple web application to check whether your password has been compromi
 - Safe to use, your password never leaves the browser
 - Hashing the password locally, sending only the first 5 characters to the HIBP API
 - Built with Bootstrap 5 and jQuery for a simple, clean interface
+
+[Live Demo](https://szabolevi98.github.io/Have-I-Been-Pwned/)
